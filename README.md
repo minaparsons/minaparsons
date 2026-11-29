@@ -1,4 +1,4 @@
-## Hi there 👋
+## [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hi+there!)](https://git.io/typing-svg)
 
 I'm Mina, a 3rd year Mathematics and Computer Science student at the University of Bristol (MEng). I code primarily in Python, with an interest in data science, machine learning, and mathematical programming.
 
