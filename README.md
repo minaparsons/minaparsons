@@ -1,8 +1,8 @@
 ## [![Typing SVG](https://readme-typing-svg.demolab.com?font=Consolas&pause=1000&color=F703CF&width=435&lines=Hi+there!)](https://git.io/typing-svg)
 I'm Mina, a 3rd year Mathematics and Computer Science student at the University of Bristol (MEng). I code primarily in Python, with an interest in data science, machine learning, and mathematical programming.
 
-- I'm currently working on a demand forecast model to inform recruitment targets for a tutoring agency. (See capacity-project)
-- I also have experience in Java, see scotland-yard.  
+⚡ I'm currently working on a demand forecast model to inform recruitment targets for a tutoring agency. (See capacity-project)
+⚡ I also have experience in Java, see scotland-yard.  
 <!--
 **minaparsons/minaparsons** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
